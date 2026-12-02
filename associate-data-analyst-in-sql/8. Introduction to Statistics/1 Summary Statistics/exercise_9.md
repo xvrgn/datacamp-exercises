@@ -7,7 +7,7 @@ Two histograms are displayed: one for Public Order Offenses and another for Misc
 Pay close attention to the **x-axis scale** on each histogram. Since the standard deviation is measured in the same units as the data, the range and spread of values along the x-axis is key to determining which distribution has a larger standard deviation.
 
 Which type of crime has a larger **standard deviation**?
-![crimeStD](crime_std.png)
+![crimeStD](images/crime_std.png)
 `
 #### ✅ Instructions
 Answer the question
