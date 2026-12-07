@@ -27,7 +27,7 @@ This repo is still in progress and will be updated regularly. Feel free to explo
 | 5       | Data Manipulation in SQL                      |   ☑    |
 | 6       | PostgreSQL Summary Stats and Window Functions |   ☑    |
 | 7       | Functions for Manipulating Data in PostgreSQL |   ☑    |
-| 8       | Introduction to Statistics                    |   ☐    |
+| 8       | Introduction to Statistics                    |   ☑    |
 | 9       | Exploratory Data Analysis in SQL              |   ☐    | 
 | 10      | Data-Driven Decision Making in SQL            |   ☐    |
 | 11      | Understanding Data Visualization              |   ☐    |
